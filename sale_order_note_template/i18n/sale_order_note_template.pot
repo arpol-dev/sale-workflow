@@ -19,6 +19,11 @@ msgid "Active"
 msgstr ""
 
 #. module: sale_order_note_template
+#: model_terms:ir.ui.view,arch_db:sale_order_note_template.view_sale_terms_template_form
+msgid "Archived"
+msgstr ""
+
+#. module: sale_order_note_template
 #: model:ir.model.fields,field_description:sale_order_note_template.field_sale_terms_template__create_uid
 msgid "Created by"
 msgstr ""
@@ -68,6 +73,7 @@ msgstr ""
 
 #. module: sale_order_note_template
 #: model_terms:ir.ui.view,arch_db:sale_order_note_template.view_order_form_terms_template
+#: model_terms:ir.ui.view,arch_db:sale_order_note_template.view_sale_terms_template_form
 msgid "Terms and Conditions"
 msgstr ""
 

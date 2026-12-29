@@ -18,7 +18,7 @@
                 <sheet>
                     <widget
                         name="web_ribbon"
-                        text="Archived"
+                        title="Archived"
                         bg_color="bg-danger"
                         invisible="active"
                     />
@@ -28,7 +28,7 @@
                         </h1>
                     </div>
                     <notebook>
-                        <page name="Terms and Conditions">
+                        <page name="Terms and Conditions" string="Terms and Conditions">
                             <field name="text" nolabel="1" />
                         </page>
                     </notebook>
